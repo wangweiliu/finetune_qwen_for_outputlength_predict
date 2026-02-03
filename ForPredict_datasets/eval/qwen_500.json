@@ -1,0 +1,6502 @@
+[
+    {
+        "id": 2,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "他在莫斯科期间担任过哪些重要职务？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "193"
+            }
+        ]
+    },
+    {
+        "id": 0,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《楚汉骄雄》是江华在无线电视拍摄的最后一部电视剧吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "204"
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "加法的单位元是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "207"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "模范邨C1座05A及10A室是在哪一年加建的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "216"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "倪敏然投资的首个罐装咖啡品牌名称是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "68"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "林占梅去世的直接原因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "332"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "田文烈在北洋政府担任过什么职务？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "402"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "梅根在担任王室工作期间曾考虑自杀吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "244"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "佐迪·高美斯被外借到史云斯的时间和费用是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "248"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "二条为氏在何时因何原因与弟弟发生领地纠纷"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "615"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪一分队在战斗中被F4F击落一架99式"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "623"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "凯瑟琳·李·贝兹创作的歌词最初发表于何时？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "104"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "真田幸隆的计谋如何导致砥石城失守？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "685"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "亚述和花剌子模在何时驱动了铁甲骑兵的发展"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "833"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1938年黄河决堤的决策及借口是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "605"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "隋白釉龙柄双联传瓶属于禁止出境展览的国家一级文物吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "355"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "煤矿事故中，哪些因素可能导致爆炸？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "794"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2002年Twins在四大颁奖礼中共获得多少奖项"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "352"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "尼古拉二世家族遗体焚毁的证据包括哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "880"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "龙族悍将截至2016年发行了多少张录音室专辑"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "512"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "UPR中关于LGBTI群体的建议接受率是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "730"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2006年广东省对外贸易额占全国的比例是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "193"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "梅龚彬在中共秘密战线上的抗日三杰中担任什么角色"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "279"
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第二次君士坦丁堡公会议如何处理“三章案”？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "777"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "MPay澳门钱包的余额在什么情况下可以退回？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "357"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "交换器如何通过物理端口学习MAC地址并处理未知目标地址的帧"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "919"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "四足类头颅骨的前后部分长度比例有何特点？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "760"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "无敌级战列巡洋舰在日德兰海战中因被击中导致何种后果"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "555"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "宫崎骏为何将《永远常在》选为《神隐少女》片尾曲？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "629"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "清末民初国语运动中，谁提出用南京话统一全国语言？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "239"
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新德里在2014年1月的细颗粒物日均读数达到多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "135"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "贝雷戈瓦因何原因在1993年5月1日自杀"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "254"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "董卓废黜少帝并改立陈留王的原因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "735"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "兽人的头发颜色和样式有哪些特点"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "999"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "原虎胤的别名及后世称号是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "343"
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《崇尚麻里子》是哪一年发行的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "159"
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "应试教育的起源与凯洛夫教育学有何关系？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "966"
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "电影中绊脚石组织的内部运作灵感来自导演父亲对伊朗门事件的调查经历吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "616"
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《UZA》的双center成员是谁"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "129"
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁是世界上首例人类心脏移植手术的实施者？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "206"
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "月海在逃脱后生下的双胞胎分别叫什么名字？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "101"
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "鱼猎龙背帆在臀部的分部特征是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "324"
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "小篆阶段形声字的比例是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "458"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "翻译概率的计算如何转化为词对齐问题"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1428"
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李朝时期升龙城的城垒工程规模如何"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "758"
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "临平区2021年拆分后包含哪些街道和镇？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "798"
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国免签证计划目前有多少参与国家"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "581"
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中华民国和中华人民共和国驻黎巴嫩历任大使名录及时间"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1260"
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国哲学的主要起源时期和代表流派有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1413"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "希特勒的私人医生莫雷尔如何导致其成瘾"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "673"
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《星洲日报》创刊于何时"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "61"
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "坂口䙥子的出生地和原名分别是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "114"
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "王后学院旧庭院的建造时间有多长？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "140"
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "宝来最初配备的引擎类型是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "186"
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "双林镇何时与西林村合并更名"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "144"
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "吕美荪因何事被袁克文慰问？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "286"
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "女子自由体操是否需要配乐"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "354"
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "25.5米广九空调列车组何时研制？由哪家工厂制造？使用何种空调机组和转向架"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "449"
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "宫崎骏因哪部动画开始对动画产生兴趣？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "205"
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "查尔斯·巴贝奇设计的差分机被视为现代计算机的先驱吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "549"
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纪贯之为何使用假名创作和歌"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "588"
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "屏东大同高中校地面积是多少公顷"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "75"
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台湾目前的五星级王子大饭店有哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "709"
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "接吻时人们头偏向哪边的比例是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国驻印军何时开始反攻胡康河谷的日军第18师团"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "400"
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "如何制备纯的镤金属？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "904"
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "单双倍体生命周期中，个体如何交替存在？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "627"
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "山崎之战发生的时间、地点及参战双方是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "380"
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "永贺高速公路的起点、终点及分段情况是怎样的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "492"
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1954年驻欧美国空军训练组织的主要任务是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "592"
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "胡格诺派名称的由来有哪些说法"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "934"
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新课标改革何时开始执行"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "295"
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "GIGN的前身是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "457"
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "蒙古护照在2025年亨利护照指数中的免签国家数量及排名是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "365"
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "湖南卫视频道包装分拆为哪两个工作室"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "270"
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "广州西站的流西联络线原址位于何处？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "164"
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "长棘天竺鲷的分布海域有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "363"
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "氧循环的三个主要贮存池是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "256"
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "恩平市的年均气温是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "137"
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "资本主义的基本矛盾是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "672"
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卡布瑞拉与底特律老虎签订的合约金额及历史排名"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "979"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新界区专线小巴98线的全程收费是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "63"
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台湾现行行政区划如何划分？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "789"
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些动物被发现存在认知偏差现象"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1030"
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "西尔斯大厦何时正式更名为威利斯大厦？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "106"
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "波斯语在哪些国家和地区有使用者？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "638"
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "刘整何时投降元朝并被封为何官职"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "147"
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "古希腊-罗马哲学分为哪几个时期"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1267"
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "当formula_41为非负常数向量时，formula_44服从何种分布？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "773"
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "网络水军的起源时间是什么时候？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "498"
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哈布纳菲厄泽的精灵传说中，破坏精灵家园的难度如何"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "469"
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "普拉亚格拉吉改名时间及原名是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "327"
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "梁日华如何在未完成神学学位的情况下成为牧师"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "698"
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "拿破仑三世在1860年后如何调整政治体制？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1012"
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪种巢箱类型更受麻雀青睐"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "837"
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "成为常任上诉法官需要满足哪些条件"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "759"
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "通过测量铅-210和铅-206的比例可以确定样本的年龄吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1057"
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "置富花园的剩余地积比率问题是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "740"
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "污染的水域如何影响女王蛇的生态？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "674"
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布克哈德·弗里克模型和佩卡·皮寇模型如何预测超重元素轨道填充顺序"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1191"
+            }
+        ]
+    },
+    {
+        "id": 105,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "这部电影中，月球能源开发公司的名称是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "57"
+            }
+        ]
+    },
+    {
+        "id": 101,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "世界最高的高原是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "124"
+            }
+        ]
+    },
+    {
+        "id": 109,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "观澜街道截至2017年的总人口是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "169"
+            }
+        ]
+    },
+    {
+        "id": 106,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "马其顿王朝的创立者是谁？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "189"
+            }
+        ]
+    },
+    {
+        "id": 108,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "伦敦政经学院在2016年QS专业排名中，有多少专业进入前八？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "258"
+            }
+        ]
+    },
+    {
+        "id": 110,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "民视四季台何时再次更名为民视台湾台？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "241"
+            }
+        ]
+    },
+    {
+        "id": 107,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李友邦的哪些著作在1990年代后重新出版？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "310"
+            }
+        ]
+    },
+    {
+        "id": 104,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "老惠城话中天亮和水缸的称呼分别是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "356"
+            }
+        ]
+    },
+    {
+        "id": 102,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "玉皇阁的现存主要建筑是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "358"
+            }
+        ]
+    },
+    {
+        "id": 113,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "毛盖猪笼草的捕虫笼高度和宽度分别是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "187"
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "爱沙尼亚社会民主党是从哪个组织诞生的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "418"
+            }
+        ]
+    },
+    {
+        "id": 117,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李侨在嘉靖三十三年升任什么官职"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "121"
+            }
+        ]
+    },
+    {
+        "id": 118,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《DA师》中DA的全称是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "151"
+            }
+        ]
+    },
+    {
+        "id": 111,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "圣玫瑰学园的命名来源是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "473"
+            }
+        ]
+    },
+    {
+        "id": 121,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "英女皇维多利亚登基五十周年香港庆典的具体日期是什么时候？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "156"
+            }
+        ]
+    },
+    {
+        "id": 116,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "翠冠梨的产地和获奖情况是？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "396"
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "帕切科执教博阿维斯塔期间获得的葡萄牙顶级联赛冠军是哪个赛季？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "124"
+            }
+        ]
+    },
+    {
+        "id": 120,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卡维林在莫斯科文科中学期间开始对文学产生兴趣并阅读了哪些作家的作品？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "411"
+            }
+        ]
+    },
+    {
+        "id": 126,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "慧慈是通过哪个节目首登娱乐圈并打开知名度"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "89"
+            }
+        ]
+    },
+    {
+        "id": 112,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些东南亚国家前十大富豪中闽南人占多数？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "688"
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些国家领导人和外国政要曾接受北京饭店理发室的服务？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "367"
+            }
+        ]
+    },
+    {
+        "id": 119,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "佛光山佛陀纪念馆的建立与佛牙舍利有何关联"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "517"
+            }
+        ]
+    },
+    {
+        "id": 114,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "冷泉为相与二条为氏的领地争执最终如何解决"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "705"
+            }
+        ]
+    },
+    {
+        "id": 100,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "明朝皇子成年后何时就藩？其岁禄如何规定"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "981"
+            }
+        ]
+    },
+    {
+        "id": 130,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "孙过庭最高曾任什么官职？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "109"
+            }
+        ]
+    },
+    {
+        "id": 127,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "大连海洋大学的前身是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "178"
+            }
+        ]
+    },
+    {
+        "id": 129,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "暗杀神游戏支持多少名玩家？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "159"
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "斑犀鸟属下属几种物种"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "438"
+            }
+        ]
+    },
+    {
+        "id": 128,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "穆罕默德·帕夏·索科洛维奇桥由谁设计？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "186"
+            }
+        ]
+    },
+    {
+        "id": 136,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪部电影使用了洛珊与杨坤共同创作的《会不会》作为主题曲？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "168"
+            }
+        ]
+    },
+    {
+        "id": 132,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "贾维为何在被释放后跳河身亡？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "230"
+            }
+        ]
+    },
+    {
+        "id": 135,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "艾伦的《文思枯竭》何时在何处上演并首次担任导演"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "196"
+            }
+        ]
+    },
+    {
+        "id": 131,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《监狱兔》中基廉列克逃狱的原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "382"
+            }
+        ]
+    },
+    {
+        "id": 115,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "自然数定义在ZFC集合论中不可行的原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1007"
+            }
+        ]
+    },
+    {
+        "id": 134,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "西营盘站B1/B2出口和升降机的启用时间分别是何时？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "321"
+            }
+        ]
+    },
+    {
+        "id": 133,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "济南市府学文庙的千年大修工程何时启动并修复了哪些建筑？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "371"
+            }
+        ]
+    },
+    {
+        "id": 145,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "锡瓦什湖的别名是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "80"
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "东城会为何联合其他黑道组织对抗近江连合？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "761"
+            }
+        ]
+    },
+    {
+        "id": 141,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卑诗体育馆屋顶事故的主要原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "349"
+            }
+        ]
+    },
+    {
+        "id": 147,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2013年小麦在全球粮食作物总产量中的排名是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "155"
+            }
+        ]
+    },
+    {
+        "id": 139,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《西洋番国志》记载了多少个西洋国家"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "439"
+            }
+        ]
+    },
+    {
+        "id": 140,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "巴甫洛夫晚年研究什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "467"
+            }
+        ]
+    },
+    {
+        "id": 137,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "吕秀莲为何坚持《玉山午报》英文名称定为“Formosa Post”"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "634"
+            }
+        ]
+    },
+    {
+        "id": 148,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "杏花越野赛首次举办的年份和地点？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "127"
+            }
+        ]
+    },
+    {
+        "id": 143,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《下集》为何选择真实3D拍摄而非后期转换？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "531"
+            }
+        ]
+    },
+    {
+        "id": 142,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "日本在1945年7月有多少架可用飞机用于神风特攻？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "568"
+            }
+        ]
+    },
+    {
+        "id": 138,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些国家曾将比特币列为法定货币"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "858"
+            }
+        ]
+    },
+    {
+        "id": 146,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "耐克在长江污染事件中未采取哪些环保措施？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "548"
+            }
+        ]
+    },
+    {
+        "id": 144,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "兴登堡号飞艇起火的真正原因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "783"
+            }
+        ]
+    },
+    {
+        "id": 149,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "沙利度胺事件促成的药品监管法案何时通过并有何规定"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "805"
+            }
+        ]
+    },
+    {
+        "id": 155,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "曹州教案发生于哪一年？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "81"
+            }
+        ]
+    },
+    {
+        "id": 152,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "诺奥马何时因破坏巫统被开除党籍"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "106"
+            }
+        ]
+    },
+    {
+        "id": 157,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "梁鹄擅长哪种书法字体"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "147"
+            }
+        ]
+    },
+    {
+        "id": 159,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李志民在1955年担任中国人民志愿军哪些职务"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "188"
+            }
+        ]
+    },
+    {
+        "id": 150,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "军阀割据时期的时间范围是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "332"
+            }
+        ]
+    },
+    {
+        "id": 158,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "南方联盟由哪些球队组成"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "375"
+            }
+        ]
+    },
+    {
+        "id": 156,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "发箍名称的由来是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "376"
+            }
+        ]
+    },
+    {
+        "id": 161,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《幕末机关说》的播放平台和总集数是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "274"
+            }
+        ]
+    },
+    {
+        "id": 153,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国共产党何时将“抗日反蒋”口号改为“逼蒋抗日”？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "440"
+            }
+        ]
+    },
+    {
+        "id": 151,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《摩诃摩耶经》中七百岁时哪位比丘灭邪见幢并燃正法炬"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "456"
+            }
+        ]
+    },
+    {
+        "id": 164,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "塔维拉塔的暗房通过针孔投影原理展示老城全景吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "242"
+            }
+        ]
+    },
+    {
+        "id": 169,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "富兰克林在伦敦期间在哪里工作？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "250"
+            }
+        ]
+    },
+    {
+        "id": 154,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国大联盟球场的打击预备区有什么特征"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "722"
+            }
+        ]
+    },
+    {
+        "id": 170,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "aiko单曲《两人》的c/w曲《变成向日葵》首次收录于哪一年"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "141"
+            }
+        ]
+    },
+    {
+        "id": 171,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "文档中列出的年份有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "37"
+            }
+        ]
+    },
+    {
+        "id": 162,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新加坡集选区制度设立时间及反对党未获席次的情况"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "638"
+            }
+        ]
+    },
+    {
+        "id": 174,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "潮汕铁路的建设时间和通车时间是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "123"
+            }
+        ]
+    },
+    {
+        "id": 160,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "用0.618法确定试点时，每次试验如何缩小存优范围？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "798"
+            }
+        ]
+    },
+    {
+        "id": 163,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2019年塔桥接待访客数量及在收费景点中的排名"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "696"
+            }
+        ]
+    },
+    {
+        "id": 175,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新庄仔埤的别名及位置在哪里？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "234"
+            }
+        ]
+    },
+    {
+        "id": 167,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "亚德·瓦谢姆如何评价葡萄牙在二战期间对犹太人的援助"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "888"
+            }
+        ]
+    },
+    {
+        "id": 166,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "曹操如何管理南匈奴"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "911"
+            }
+        ]
+    },
+    {
+        "id": 165,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "非确定性程序的指称语义中，幂域构造如何表示？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "937"
+            }
+        ]
+    },
+    {
+        "id": 179,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "邓小平1979年访美时，陶驷驹如何协调竹联帮协助安保"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "290"
+            }
+        ]
+    },
+    {
+        "id": 177,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1992年波兰团结工联发起首次罢工反对什么政策"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "463"
+            }
+        ]
+    },
+    {
+        "id": 173,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "精神分裂症患者与普通人群的吸烟率有何差异？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "633"
+            }
+        ]
+    },
+    {
+        "id": 168,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "科尔在2015年总决赛中如何通过启用五小阵容击败骑士夺冠"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "992"
+            }
+        ]
+    },
+    {
+        "id": 184,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "阿隆索在2013赛季获得多少场分站胜利"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "132"
+            }
+        ]
+    },
+    {
+        "id": 176,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "阿勒曼尼语文学的代表作是哪部作品"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "621"
+            }
+        ]
+    },
+    {
+        "id": 172,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "慧安和硕公主园寝的建筑结构及宝顶归属是怎样的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "828"
+            }
+        ]
+    },
+    {
+        "id": 180,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "波兰国旗由哪些颜色构成？何时被正式采用"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "284"
+            }
+        ]
+    },
+    {
+        "id": 188,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "里耶韦斯蒙位于法国的哪个大区和省份？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "76"
+            }
+        ]
+    },
+    {
+        "id": 183,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "BAE系统公司是何时由哪些公司合并成立的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "284"
+            }
+        ]
+    },
+    {
+        "id": 181,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "汤玛斯·巴克礼在台湾设立的机构是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "396"
+            }
+        ]
+    },
+    {
+        "id": 187,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "赵元僖在987年四月上疏中提出了哪些关于乡兵招募的建议"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "413"
+            }
+        ]
+    },
+    {
+        "id": 182,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "弗赖堡何时推出数字免费城市网络？该网络的主要功能包括哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "655"
+            }
+        ]
+    },
+    {
+        "id": 194,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁扩建了该建筑"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "131"
+            }
+        ]
+    },
+    {
+        "id": 178,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "菩萨摩诃萨如何代受众生之苦以成就佛果"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1157"
+            }
+        ]
+    },
+    {
+        "id": 192,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2014年6月4日商台因何佐芝离世如何调整台徽及纪念活动"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "473"
+            }
+        ]
+    },
+    {
+        "id": 186,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "泰缅孤军第三、五军何时被泰国政府允许留下并获得什么番号"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "664"
+            }
+        ]
+    },
+    {
+        "id": 185,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布鲁诺的著作《论无限宇宙和世界》中提出了哪些观点？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "747"
+            }
+        ]
+    },
+    {
+        "id": 191,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "海山馆名称的由来是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "563"
+            }
+        ]
+    },
+    {
+        "id": 196,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁是第十世班禅额尔德尼·确吉坚赞的生父？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "240"
+            }
+        ]
+    },
+    {
+        "id": 193,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "披带上的十字图案数量及象征意义是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "657"
+            }
+        ]
+    },
+    {
+        "id": 199,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "戴凤翔的曾祖、祖父、父亲和母亲分别是谁？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "249"
+            }
+        ]
+    },
+    {
+        "id": 190,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "太阳风如何通过克耳文-亥姆霍兹波渗透地球磁层顶？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "835"
+            }
+        ]
+    },
+    {
+        "id": 189,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "双相障碍治疗中哪些心理疗法有较好证据支持？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1038"
+            }
+        ]
+    },
+    {
+        "id": 195,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "萨曼王朝翻译古兰经成波斯语有何影响"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "661"
+            }
+        ]
+    },
+    {
+        "id": 197,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《极上生徒会》隐密部的职责是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "589"
+            }
+        ]
+    },
+    {
+        "id": 198,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "德意志帝国成立时普鲁士国王为何采用“德意志皇帝”称号？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "985"
+            }
+        ]
+    },
+    {
+        "id": 205,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "维特雷市镇2018年的人口数量是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "79"
+            }
+        ]
+    },
+    {
+        "id": 200,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "康斯坦察的古称是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "139"
+            }
+        ]
+    },
+    {
+        "id": 201,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "香港5月的平均气温是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "142"
+            }
+        ]
+    },
+    {
+        "id": 207,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "毛泽东1965年5月21日到访茶陵县后，何时再次经过并写下《重上井冈山》？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "212"
+            }
+        ]
+    },
+    {
+        "id": 210,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "防暴警察在此次行动中施放了多少催泪烟？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "132"
+            }
+        ]
+    },
+    {
+        "id": 208,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "大叶桃花心木被列为哪种国际公约的附录二物种"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "255"
+            }
+        ]
+    },
+    {
+        "id": 204,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "杨宝发在九三水灾后慰问灾民时，为何遭到灾民责骂"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "304"
+            }
+        ]
+    },
+    {
+        "id": 214,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "吉隆坡天后宫（乐圣岭天后宫）的建成和开幕时间分别是哪一年？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "132"
+            }
+        ]
+    },
+    {
+        "id": 215,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《Successful Mission》是林原惠哪部动画的片头曲？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "118"
+            }
+        ]
+    },
+    {
+        "id": 206,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "毕达哥拉斯学派认为事物的实质和结构由什么决定？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "392"
+            }
+        ]
+    },
+    {
+        "id": 202,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏报案审判结果及判决日期是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "396"
+            }
+        ]
+    },
+    {
+        "id": 212,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "京兆地方是何时由顺天府改名而来的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "269"
+            }
+        ]
+    },
+    {
+        "id": 209,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《Code Geass》中黑色骑士团的宗旨和领导人是谁？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "507"
+            }
+        ]
+    },
+    {
+        "id": 221,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "蔡其达认为被资遣的主因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "134"
+            }
+        ]
+    },
+    {
+        "id": 218,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "熙彦在清末担任过哪些重要官职？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "258"
+            }
+        ]
+    },
+    {
+        "id": 203,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么青海站不考虑改名以避免与青梅站混淆？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "738"
+            }
+        ]
+    },
+    {
+        "id": 224,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "袁则留如何参与台湾证券交易所的筹备创建工作？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "179"
+            }
+        ]
+    },
+    {
+        "id": 225,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "尹鸿博何时加盟梅州客家？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "103"
+            }
+        ]
+    },
+    {
+        "id": 216,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1971年公安部机构调整中增设了哪些组别和部门？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "667"
+            }
+        ]
+    },
+    {
+        "id": 223,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "超氧化钾用于哪些密闭系统的氧气再生？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "506"
+            }
+        ]
+    },
+    {
+        "id": 217,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "徐阶在庚戌之变中提出何种策略以应对俺答入侵"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "757"
+            }
+        ]
+    },
+    {
+        "id": 228,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "王炳南在担任驻波兰大使期间担任中美大使级会谈的中方首席代表吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "179"
+            }
+        ]
+    },
+    {
+        "id": 211,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "川剧传统剧目数量及代表性剧目有哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1023"
+            }
+        ]
+    },
+    {
+        "id": 213,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些古代文化中存在杀婴现象"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1022"
+            }
+        ]
+    },
+    {
+        "id": 229,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "这部漫画的电视动画在哪些电视台播放过"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "216"
+            }
+        ]
+    },
+    {
+        "id": 219,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "数字有线电视如何通过设备让用户自由选择频道？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "950"
+            }
+        ]
+    },
+    {
+        "id": 234,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "基欧汉的著作《霸权之后》出版于哪一年？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "79"
+            }
+        ]
+    },
+    {
+        "id": 222,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "利留卡拉尼女王的音乐作品如何融合西式和声元素保存夏威夷传统诗歌？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "910"
+            }
+        ]
+    },
+    {
+        "id": 220,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1942年盟军在荷属东印度群岛的指挥体系存在哪些问题"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1040"
+            }
+        ]
+    },
+    {
+        "id": 232,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "根据赵佗的陈述，秦始皇何时开始南征百越"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "283"
+            }
+        ]
+    },
+    {
+        "id": 230,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "日本首个现代百科全书是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "439"
+            }
+        ]
+    },
+    {
+        "id": 236,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "长桥街道下辖哪些居委会？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "201"
+            }
+        ]
+    },
+    {
+        "id": 226,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "不同地区汉字“匕”部的第二画字形有何差异"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "765"
+            }
+        ]
+    },
+    {
+        "id": 240,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1932年5月1日，中央社改组为何名称及迁至何处"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "183"
+            }
+        ]
+    },
+    {
+        "id": 231,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "物权请求权的三种类型及对应的法律条文有哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "604"
+            }
+        ]
+    },
+    {
+        "id": 227,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "石牌城中村传统门楼与现代建筑如何体现文化新旧兼容"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "939"
+            }
+        ]
+    },
+    {
+        "id": 242,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "囚徒困境的提出者是谁"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "207"
+            }
+        ]
+    },
+    {
+        "id": 241,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "瓦町站2021年度的平均上下车人次是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "266"
+            }
+        ]
+    },
+    {
+        "id": 244,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "上海政法学院图书馆的阅览座位数量是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "87"
+            }
+        ]
+    },
+    {
+        "id": 238,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "香港政府何时开始大规模发展新市镇？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "499"
+            }
+        ]
+    },
+    {
+        "id": 248,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第二层台基高出第一层台基多少米？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "143"
+            }
+        ]
+    },
+    {
+        "id": 246,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "迈克格雷戈2009年9月出版的印第安纳琼斯小说名称是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "246"
+            }
+        ]
+    },
+    {
+        "id": 237,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁建议将孔子排在祭祀首位"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "631"
+            }
+        ]
+    },
+    {
+        "id": 249,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新帕扎尔在奥斯曼帝国统治时期的名称是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "198"
+            }
+        ]
+    },
+    {
+        "id": 235,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台湾哪些政治献金案因附加条件被认定为贿赂"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "826"
+            }
+        ]
+    },
+    {
+        "id": 233,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "正十二面体烷完全脱氢产物C20的存在如何确定？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1002"
+            }
+        ]
+    },
+    {
+        "id": 243,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "7月20日至23日，阿勒颇市的战斗中，政府军和反对派在哪些地区发生了激烈交火"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "602"
+            }
+        ]
+    },
+    {
+        "id": 239,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "学生通过分析薰衣草油或乙烯含量学习气相色谱吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "980"
+            }
+        ]
+    },
+    {
+        "id": 247,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "警方在游行途中开枪示警的具体原因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "598"
+            }
+        ]
+    },
+    {
+        "id": 245,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谢飞电影中有哪些具体的场面和段落体现了艺术美"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1086"
+            }
+        ]
+    },
+    {
+        "id": 258,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2012年香港立法会选举中，民主党议席减少至多少席并失去泛民第一大党地位？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "67"
+            }
+        ]
+    },
+    {
+        "id": 251,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "罗拔·高伦何时以波士文裁决免费加盟西布朗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "153"
+            }
+        ]
+    },
+    {
+        "id": 257,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "地下社会何时因租约到期关闭？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "155"
+            }
+        ]
+    },
+    {
+        "id": 254,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "吴蔚然获得过什么最高荣誉？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "186"
+            }
+        ]
+    },
+    {
+        "id": 250,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "噶玛兰族的全黑服饰由谁穿着"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "232"
+            }
+        ]
+    },
+    {
+        "id": 252,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "豫章书院现在的所在地是哪所学校"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "246"
+            }
+        ]
+    },
+    {
+        "id": 260,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "朱云卿在1931年因何原因被国民政府刺杀"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "188"
+            }
+        ]
+    },
+    {
+        "id": 261,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "威尔森·罗德里格斯·丰塞卡目前效力于哪支球队"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "115"
+            }
+        ]
+    },
+    {
+        "id": 255,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "巴泰勒米在烈火审判中受伤的具体原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "289"
+            }
+        ]
+    },
+    {
+        "id": 264,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "爱沙尼亚共和国截至2020年3月5日的总人口是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "74"
+            }
+        ]
+    },
+    {
+        "id": 262,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "陈充恩校长何时召集同事策划锺灵中学复校"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "157"
+            }
+        ]
+    },
+    {
+        "id": 253,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "伍珀塔尔市由哪些地区合并而成？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "334"
+            }
+        ]
+    },
+    {
+        "id": 270,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2018年机构改革后国家中医药管理局由哪个部门管理"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "104"
+            }
+        ]
+    },
+    {
+        "id": 267,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "海卫八的质量是海卫一的多少百分比"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "209"
+            }
+        ]
+    },
+    {
+        "id": 263,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《烈火青春》因何原因在上映后被停映"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "408"
+            }
+        ]
+    },
+    {
+        "id": 256,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "勒高夫关于心态史的著作名称及其提出的集体特征观点是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "665"
+            }
+        ]
+    },
+    {
+        "id": 273,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哈密尔顿机场火灾后重建拨款多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "237"
+            }
+        ]
+    },
+    {
+        "id": 259,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "赤狐感染毛囊虫病后，毛发脱落的起始部位和死亡时间是多久？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "726"
+            }
+        ]
+    },
+    {
+        "id": 265,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "GPU的别称有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "536"
+            }
+        ]
+    },
+    {
+        "id": 277,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "司马南何时因质疑联想集团被平台禁言？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "170"
+            }
+        ]
+    },
+    {
+        "id": 274,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "红楼梦奖的创立时间、主办方及命名依据是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "360"
+            }
+        ]
+    },
+    {
+        "id": 278,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "绿光军团的成员数量是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "175"
+            }
+        ]
+    },
+    {
+        "id": 268,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "别费尔德-布朗效应是否由空气电离产生推力"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "682"
+            }
+        ]
+    },
+    {
+        "id": 269,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "南新宿站的车站结构是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "681"
+            }
+        ]
+    },
+    {
+        "id": 279,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "英女王伊丽莎白二世加冕仪式的狮鹫纹章现藏于哪个加拿大博物馆"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "119"
+            }
+        ]
+    },
+    {
+        "id": 272,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "日本在南方起义中提供了哪些具体的军事支持"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "636"
+            }
+        ]
+    },
+    {
+        "id": 285,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2012年全市城镇新增就业人员数量是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "57"
+            }
+        ]
+    },
+    {
+        "id": 271,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "忠烈祠的建筑风格及题字人物有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "801"
+            }
+        ]
+    },
+    {
+        "id": 282,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "吴健雄留学密歇根大学的经费由谁提供"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "211"
+            }
+        ]
+    },
+    {
+        "id": 266,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国情报机构如何通过红队流程分析证据确认宾·拉登为行动目标？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "980"
+            }
+        ]
+    },
+    {
+        "id": 284,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2007年12月14日宝顺路及宝邑路交界发生何种致命交通事故"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "317"
+            }
+        ]
+    },
+    {
+        "id": 281,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "本区有哪些知名的文化设施和美术馆？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 286,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "加勒比球会锦标赛何时停办及被哪个赛事取代"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "335"
+            }
+        ]
+    },
+    {
+        "id": 287,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "雪鞋猫的体型和体重范围是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "400"
+            }
+        ]
+    },
+    {
+        "id": 275,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "柔术最早的流派及其名称起源是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "910"
+            }
+        ]
+    },
+    {
+        "id": 280,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "九头蛇死后，海格力斯如何处理其胆汁？毒箭又如何导致喀戎和自己的死亡"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "639"
+            }
+        ]
+    },
+    {
+        "id": 283,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "尼科美迪斯蚌线的定义是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "688"
+            }
+        ]
+    },
+    {
+        "id": 276,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "徐东战役中，国军为何误判华东野战军行动并宣传“徐东大捷”"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "987"
+            }
+        ]
+    },
+    {
+        "id": 293,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "塔院寺因何得名"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "193"
+            }
+        ]
+    },
+    {
+        "id": 289,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "如来神掌电影的版权归属于哪位作者"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "503"
+            }
+        ]
+    },
+    {
+        "id": 288,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "血房地图整理版的下榜标准是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "600"
+            }
+        ]
+    },
+    {
+        "id": 294,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "黄吻蝴蝶鱼分布于哪些海域"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "223"
+            }
+        ]
+    },
+    {
+        "id": 299,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高体干何时被授予中国人民解放军少将？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "93"
+            }
+        ]
+    },
+    {
+        "id": 295,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "堪察加半岛有多少座火山属于世界自然遗产？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "248"
+            }
+        ]
+    },
+    {
+        "id": 298,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布鲁克林大桥的启用时间、主跨长度和结构类型是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "117"
+            }
+        ]
+    },
+    {
+        "id": 292,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "玛莉·里昂在1961年对X染色体失活的研究提出了什么理论"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "504"
+            }
+        ]
+    },
+    {
+        "id": 291,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布比卡因在分娩期间硬膜腔外麻醉及术后疼痛管理中的主要用途是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "645"
+            }
+        ]
+    },
+    {
+        "id": 290,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "燕麦在制造过程中可能混入哪些含有麸质的谷类？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "754"
+            }
+        ]
+    },
+    {
+        "id": 297,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "GammaChrome S18的Pure HDTV技术如何避免信号衰减？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "675"
+            }
+        ]
+    },
+    {
+        "id": 296,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国卫生及公共服务部提出的Healthy People 2000将哪些措施列为促进健康的重要作法"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "766"
+            }
+        ]
+    },
+    {
+        "id": 309,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国女排在2010年世界女排锦标赛中获得的最终排名是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "68"
+            }
+        ]
+    },
+    {
+        "id": 306,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "秘鲁番荔枝果实成熟后会变成什么颜色"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "174"
+            }
+        ]
+    },
+    {
+        "id": 305,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "西加里曼丹省的气候类型及年均降雨量是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "301"
+            }
+        ]
+    },
+    {
+        "id": 307,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "地中海僧海豹的分布区域是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "471"
+            }
+        ]
+    },
+    {
+        "id": 302,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "赵高与李斯合谋篡改遗诏后，导致扶苏、蒙恬被赐死吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "489"
+            }
+        ]
+    },
+    {
+        "id": 303,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "四二六社论发布后，学生抗议活动如何发展？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "583"
+            }
+        ]
+    },
+    {
+        "id": 308,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "辛亥革命后，西藏、蒙古及关内十八省中十五省是否宣告独立？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "626"
+            }
+        ]
+    },
+    {
+        "id": 310,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第七代身份证的记载项目包括哪些内容"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "562"
+            }
+        ]
+    },
+    {
+        "id": 313,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "根据蒙特利尔议定书，臭氧层何时能恢复到1980年的水平"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "301"
+            }
+        ]
+    },
+    {
+        "id": 315,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卡莫罗战役的别称有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "308"
+            }
+        ]
+    },
+    {
+        "id": 304,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "原核细胞和真核细胞分别由哪些生物构成"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "941"
+            }
+        ]
+    },
+    {
+        "id": 312,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "格莱斯顿如何评价第一次鸦片战争"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "700"
+            }
+        ]
+    },
+    {
+        "id": 318,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "辛亥武汉光复战役中革命军的总牺牲人数是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "291"
+            }
+        ]
+    },
+    {
+        "id": 300,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中子星演化成哪些形态需要奇异物质假说成立"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1094"
+            }
+        ]
+    },
+    {
+        "id": 311,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "II组金伯利岩为何被重新归类为橙岩？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "921"
+            }
+        ]
+    },
+    {
+        "id": 314,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "亚历克西斯·弗洛雷斯绑架杀害小埃里亚娜案中，凶手如何利用豪尔赫提供的衣物作为关键证据？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "627"
+            }
+        ]
+    },
+    {
+        "id": 317,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "湖南的别称“芙蓉国”来源于何处"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "557"
+            }
+        ]
+    },
+    {
+        "id": 323,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏珊·梅尔离婚后使用什么姓氏？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "149"
+            }
+        ]
+    },
+    {
+        "id": 316,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《淮南子》的宇宙论中，天地是如何由阴阳二气分化形成的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "823"
+            }
+        ]
+    },
+    {
+        "id": 324,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "安德鲁·E·鲁宾的昵称如何成为Android操作系统的名称？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "373"
+            }
+        ]
+    },
+    {
+        "id": 320,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "马来西亚影子内阁成员的主要职责是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "580"
+            }
+        ]
+    },
+    {
+        "id": 330,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "张西曼在1945年创办了哪本杂志并担任总编辑？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "43"
+            }
+        ]
+    },
+    {
+        "id": 327,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "达什拉斯·曼吉为何独自挖掘道路？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "364"
+            }
+        ]
+    },
+    {
+        "id": 325,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "日本社会党何时放弃社会主义路线并改组为新政党"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "499"
+            }
+        ]
+    },
+    {
+        "id": 319,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "丢番图方程有解的条件是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "738"
+            }
+        ]
+    },
+    {
+        "id": 333,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2009年东亚运动会壁球赛单打比赛在哪个场馆举行？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "78"
+            }
+        ]
+    },
+    {
+        "id": 334,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "混合双打决赛的比分是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "105"
+            }
+        ]
+    },
+    {
+        "id": 321,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些种族群体在家庭互联网接入方面存在显著差异"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "914"
+            }
+        ]
+    },
+    {
+        "id": 332,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "沙克都尔扎布在何时主持成吉思汗陵西迁？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "331"
+            }
+        ]
+    },
+    {
+        "id": 326,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "直升机如何克服反扭矩"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "848"
+            }
+        ]
+    },
+    {
+        "id": 339,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2019年上海娱乐频道和星尚频道合并后的新频道名称是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "85"
+            }
+        ]
+    },
+    {
+        "id": 322,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些典故体现了古代仁政和放生的思想？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1150"
+            }
+        ]
+    },
+    {
+        "id": 341,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "京野菜的产值占京都市农产品总产值的比例是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "141"
+            }
+        ]
+    },
+    {
+        "id": 335,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "翁布里亚语中元音间-s-的R化规则是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "693"
+            }
+        ]
+    },
+    {
+        "id": 331,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布加勒斯特的公共交通系统由哪些部分组成？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "825"
+            }
+        ]
+    },
+    {
+        "id": 338,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "北齐何时夺取北周汾州和姚襄城"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 328,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些新兴行业取代了美国乡村的传统工业？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1039"
+            }
+        ]
+    },
+    {
+        "id": 301,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "阿默斯福特的巴士服务由哪些公司提供？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "374"
+            }
+        ]
+    },
+    {
+        "id": 329,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《泛胜之书》记载了哪些具体的农业技术对传统农学产生影响"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1053"
+            }
+        ]
+    },
+    {
+        "id": 340,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "晏子未打招呼进屋导致越石父请求离开的原因？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "474"
+            }
+        ]
+    },
+    {
+        "id": 337,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "杨国平因何脱党参选南投县长？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "691"
+            }
+        ]
+    },
+    {
+        "id": 336,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "英国使团访华失败的原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "875"
+            }
+        ]
+    },
+    {
+        "id": 342,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《航海王电影版：强者天下》是首次由原作者尾田荣一郎担任总指挥的动画电影吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "256"
+            }
+        ]
+    },
+    {
+        "id": 345,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "迪耶普2018年交通事故造成多少人受伤"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "196"
+            }
+        ]
+    },
+    {
+        "id": 348,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "圣皮埃尔-代克西德伊属于哪个区？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "124"
+            }
+        ]
+    },
+    {
+        "id": 349,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "瑞士空军何时独立成军？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "270"
+            }
+        ]
+    },
+    {
+        "id": 344,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "印度支那豹的分布范围包括哪些地区"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "553"
+            }
+        ]
+    },
+    {
+        "id": 343,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "盛远天如何获得黑风族的宝藏？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "632"
+            }
+        ]
+    },
+    {
+        "id": 347,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第三野战军的前身由哪些部队改编而成"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "689"
+            }
+        ]
+    },
+    {
+        "id": 346,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2011年立法院通过的特别费除罪化法律条文内容是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "806"
+            }
+        ]
+    },
+    {
+        "id": 352,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "梅龚彬何时被任命为国民革命军第四军第十二师上校政治部主任"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "130"
+            }
+        ]
+    },
+    {
+        "id": 351,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "黄丽满何时开始担任广东省人大常委会主任？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "149"
+            }
+        ]
+    },
+    {
+        "id": 357,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "特蕾莎修女出生于哪里？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "160"
+            }
+        ]
+    },
+    {
+        "id": 358,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Unicode标准版本4.0中亚美尼亚字母的编码范围是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "220"
+            }
+        ]
+    },
+    {
+        "id": 362,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "程晓蕾在2005年十运会女子3000米接力和500米项目中获得什么奖牌"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "108"
+            }
+        ]
+    },
+    {
+        "id": 350,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《周礼·天官·内饔》记载了哪些动物的气味特征"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "329"
+            }
+        ]
+    },
+    {
+        "id": 355,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏格拉底的哲学思想包含哪两大理论"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "384"
+            }
+        ]
+    },
+    {
+        "id": 356,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏琼为何将赵颖送的西瓜悬于门梁"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "400"
+            }
+        ]
+    },
+    {
+        "id": 353,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布鲁诺·马尔斯的音乐风格包含哪些类型？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "533"
+            }
+        ]
+    },
+    {
+        "id": 365,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "贝瑞贡在哪一年继承刚铎摄政王之位？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "225"
+            }
+        ]
+    },
+    {
+        "id": 354,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "决胜之日的机器人补丁有哪些及如何调用"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "637"
+            }
+        ]
+    },
+    {
+        "id": 360,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "橡胶球的发明对杂耍表演技术有何影响"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "524"
+            }
+        ]
+    },
+    {
+        "id": 359,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "图坦卡蒙的疟疾DNA证据为何特殊"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "756"
+            }
+        ]
+    },
+    {
+        "id": 371,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "布斯在盖雷特农场被捕后是如何被科贝特中士击毙的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "107"
+            }
+        ]
+    },
+    {
+        "id": 366,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "王鹫属的化石物种Sarcoramphus fisheri是否属于该属"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "432"
+            }
+        ]
+    },
+    {
+        "id": 370,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "海尔维第共和国何时批准调停法令并正式停止存在？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "268"
+            }
+        ]
+    },
+    {
+        "id": 374,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《关于若干历史问题的决议》是在哪次会议上通过的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "90"
+            }
+        ]
+    },
+    {
+        "id": 361,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《请回答1988》热播如何推动中国大陆付费自习室发展？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "832"
+            }
+        ]
+    },
+    {
+        "id": 376,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1981年中华民国县市长选举中，无党籍人士当选的县市有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "167"
+            }
+        ]
+    },
+    {
+        "id": 363,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "王颂蔚的著作有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "892"
+            }
+        ]
+    },
+    {
+        "id": 364,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《神话世纪》的背景设定和资料片《泰坦》的内容是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "872"
+            }
+        ]
+    },
+    {
+        "id": 373,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "启德滨首期工程建成的街道有哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "397"
+            }
+        ]
+    },
+    {
+        "id": 369,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "伦敦地铁堤岸站2014年整修工作包含哪些设施更新"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "640"
+            }
+        ]
+    },
+    {
+        "id": 379,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "晋安区是什么时候由福州市郊区更名而来的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "119"
+            }
+        ]
+    },
+    {
+        "id": 378,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "函馆市是什么时候设立的？其面积有多大"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "155"
+            }
+        ]
+    },
+    {
+        "id": 367,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "乐施会如何倡议应对气候变化对贫困社区的影响"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "871"
+            }
+        ]
+    },
+    {
+        "id": 372,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卢师谛何时与孙中山会面并签署《建立武汉政府大纲》"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "514"
+            }
+        ]
+    },
+    {
+        "id": 382,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "于美人与王维伦何时协议离婚？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "104"
+            }
+        ]
+    },
+    {
+        "id": 384,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "西雷阿在意甲联赛的总出场次数和进球数是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "164"
+            }
+        ]
+    },
+    {
+        "id": 383,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "徐傅霖何时因不满国旗变更而退出中华革命党？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "197"
+            }
+        ]
+    },
+    {
+        "id": 368,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "汉传佛教中如来藏学说是否为主流"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "926"
+            }
+        ]
+    },
+    {
+        "id": 385,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "沈建宏2022年担任什么职位？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "207"
+            }
+        ]
+    },
+    {
+        "id": 387,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "英超欧联席位在2009-10赛季减少至多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "199"
+            }
+        ]
+    },
+    {
+        "id": 375,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "血栓闭塞性脉管炎的主要病因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "641"
+            }
+        ]
+    },
+    {
+        "id": 386,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "阿夏生下的孩子是谁？该孩子后来成为甲府宰相。"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "285"
+            }
+        ]
+    },
+    {
+        "id": 380,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "点蓝子鱼的学名和俗名有哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "417"
+            }
+        ]
+    },
+    {
+        "id": 377,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "虚竹如何获得无崖子的内力"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "608"
+            }
+        ]
+    },
+    {
+        "id": 392,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "他在哪一年夏天离开帕斯卡里的剧团并到赛茂提和拉斯旅行？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "190"
+            }
+        ]
+    },
+    {
+        "id": 394,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2021年阿蒂斯蒙斯获得的国家财政补助金额是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "231"
+            }
+        ]
+    },
+    {
+        "id": 391,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "郭进兴1995年如何助力统一狮赢得亚洲太平洋超级棒球赛冠军"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "319"
+            }
+        ]
+    },
+    {
+        "id": 390,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2024年国际足协公布候选名单的日期和设立的新奖项名称"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "397"
+            }
+        ]
+    },
+    {
+        "id": 381,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "斯里兰卡内战中Mi-24如何被用于地面火力支援？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "760"
+            }
+        ]
+    },
+    {
+        "id": 388,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "九一八事变导致中国失去东北工业，使当年国民生产总值倒退吗"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "634"
+            }
+        ]
+    },
+    {
+        "id": 397,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪台计算机是第一部量产的电脑"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "349"
+            }
+        ]
+    },
+    {
+        "id": 389,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "宋代广西钦州峒丁为何被官府用于戍边？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "839"
+            }
+        ]
+    },
+    {
+        "id": 396,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "未保留字符在URI中是否需要进行百分号编码"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "729"
+            }
+        ]
+    },
+    {
+        "id": 395,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "孟买猫配种时如何保持与缅甸猫的相似性"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "832"
+            }
+        ]
+    },
+    {
+        "id": 399,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "使用量角器测量角度时，如何根据零刻度线位置选择内圈或外圈刻度"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "789"
+            }
+        ]
+    },
+    {
+        "id": 398,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "多铎攻陷扬州后为何下令屠城？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "798"
+            }
+        ]
+    },
+    {
+        "id": 393,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "宋明理学的起源与日本哲学形成因素"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1220"
+            }
+        ]
+    },
+    {
+        "id": 405,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1945年11月中央军委后勤部改称为什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "94"
+            }
+        ]
+    },
+    {
+        "id": 404,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "德国联邦议院第一次选举是在哪一年举行的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "146"
+            }
+        ]
+    },
+    {
+        "id": 410,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "唐古拉站的海拔高度是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "85"
+            }
+        ]
+    },
+    {
+        "id": 402,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "少鳞䲢分布于哪些海域及水深范围"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "213"
+            }
+        ]
+    },
+    {
+        "id": 413,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "郑明典建立的气象数值预报系统名称是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "129"
+            }
+        ]
+    },
+    {
+        "id": 403,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "AKB48凭哪张单曲创下Oricon单曲年榜总销量第一纪录"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "364"
+            }
+        ]
+    },
+    {
+        "id": 414,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "大屯海的集雨面积是多少平方千米"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "95"
+            }
+        ]
+    },
+    {
+        "id": 406,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "印度航空2023年全新机身色彩的特征是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "472"
+            }
+        ]
+    },
+    {
+        "id": 401,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "幼狮足球会参加最高级别联赛的目的是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "498"
+            }
+        ]
+    },
+    {
+        "id": 400,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "蒽在REACH法案中被列为哪种物质"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "518"
+            }
+        ]
+    },
+    {
+        "id": 411,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "法罗群岛传统上分为几个地区"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "534"
+            }
+        ]
+    },
+    {
+        "id": 409,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "SSP5-8.5路径下，到2100年海平面上升的可能范围是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "711"
+            }
+        ]
+    },
+    {
+        "id": 408,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些H型血球凝集素存在于人类流感病毒中？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "716"
+            }
+        ]
+    },
+    {
+        "id": 412,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "天燕座中视星等为4.8的橙巨星的光谱等级和距离是多少"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "601"
+            }
+        ]
+    },
+    {
+        "id": 421,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "罗比·威廉斯和盖瑞的对唱曲〈Shame〉是何时推出的"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "153"
+            }
+        ]
+    },
+    {
+        "id": 418,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "旁遮普人的主要聚居地及人口数量是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "421"
+            }
+        ]
+    },
+    {
+        "id": 417,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "铁磁流体由什么组成？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "460"
+            }
+        ]
+    },
+    {
+        "id": 419,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "唐音的三个主要来源系统分别称为什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "419"
+            }
+        ]
+    },
+    {
+        "id": 420,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪一年中国解放军首次击落美国火蜂式无人侦察机"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "271"
+            }
+        ]
+    },
+    {
+        "id": 423,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "刘忆如如何发现林毅夫具有台湾背景？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "245"
+            }
+        ]
+    },
+    {
+        "id": 425,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "面筋的名称在哪个朝代确立"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "137"
+            }
+        ]
+    },
+    {
+        "id": 424,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "周旋因何事被吏科都给事中林聪弹劾？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "209"
+            }
+        ]
+    },
+    {
+        "id": 407,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "玄奘译《瑜伽师地论》中如何描述阿赖耶识杂染转灭及阿摩罗识成佛？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1121"
+            }
+        ]
+    },
+    {
+        "id": 416,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "康德的三个标志性哲学创造是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "689"
+            }
+        ]
+    },
+    {
+        "id": 426,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "张之洞何时与德、英、法三国签订湖广铁路借款合同"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "230"
+            }
+        ]
+    },
+    {
+        "id": 415,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "越南天主教修道院扩建及招生限制放宽的具体政策是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "818"
+            }
+        ]
+    },
+    {
+        "id": 430,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2022年滨海福斯营业额最高的三个企业及其营业额分别是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "238"
+            }
+        ]
+    },
+    {
+        "id": 427,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "新生儿出生后红细胞计数何时达到最低值？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "370"
+            }
+        ]
+    },
+    {
+        "id": 431,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "使君子的种加词“indicum”意为什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "251"
+            }
+        ]
+    },
+    {
+        "id": 433,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "扬国公主去世的具体时间和死因是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "261"
+            }
+        ]
+    },
+    {
+        "id": 439,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "如皋市2020年常住人口是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "64"
+            }
+        ]
+    },
+    {
+        "id": 422,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "翁同龢在甲午战争后如何推卸和谈责任？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "784"
+            }
+        ]
+    },
+    {
+        "id": 428,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "普军第1军何时接手英军左翼防守并导致法军战线呈马蹄形？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "569"
+            }
+        ]
+    },
+    {
+        "id": 432,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "长沙湾政府合署的前身是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "436"
+            }
+        ]
+    },
+    {
+        "id": 438,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "千禧年大奖难题的公布机构和时间是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "279"
+            }
+        ]
+    },
+    {
+        "id": 442,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "天津教案中，望海楼天主堂何时被焚毁？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "128"
+            }
+        ]
+    },
+    {
+        "id": 434,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羽岛线的建设与东海道新干线有何关联？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "605"
+            }
+        ]
+    },
+    {
+        "id": 429,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "微博认证有哪些类型及对应的认证对象？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "808"
+            }
+        ]
+    },
+    {
+        "id": 443,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪一事件开启了伊朗与伊拉克的六年紧张时期？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "382"
+            }
+        ]
+    },
+    {
+        "id": 444,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "基隆市市长的任期及选举方式是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "353"
+            }
+        ]
+    },
+    {
+        "id": 435,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "根据国际法，15至18岁公民是否可被征召入伍"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "798"
+            }
+        ]
+    },
+    {
+        "id": 448,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "织田裕二主演的《大搜查线 THE MOVIE 2》票房是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "157"
+            }
+        ]
+    },
+    {
+        "id": 440,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第二次冲击的发生原因是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "694"
+            }
+        ]
+    },
+    {
+        "id": 437,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "推理小说中如何确保读者能自行破案"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "979"
+            }
+        ]
+    },
+    {
+        "id": 441,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《吉屋出租》学校版删去了哪些场景和歌曲"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "860"
+            }
+        ]
+    },
+    {
+        "id": 436,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "manju词源如何支持其与其他满-通古斯语系语言中指代黑龙江下游词语的同源性"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1110"
+            }
+        ]
+    },
+    {
+        "id": 446,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "法国空军何时从幻影2000C升级为同等机型"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "646"
+            }
+        ]
+    },
+    {
+        "id": 447,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "东段铁路建设中因印第安人抗议和贪腐事件导致工程停顿吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "594"
+            }
+        ]
+    },
+    {
+        "id": 445,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "孙悟空原型是否受印度史诗《罗摩衍那》中哈奴曼影响"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "848"
+            }
+        ]
+    },
+    {
+        "id": 449,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "19-20世纪西方哲学的两大主要流派是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "662"
+            }
+        ]
+    },
+    {
+        "id": 454,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "积施利何时获得香港特区护照"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "106"
+            }
+        ]
+    },
+    {
+        "id": 456,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国人民解放军军事医学研究院何时迁至北京？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "114"
+            }
+        ]
+    },
+    {
+        "id": 450,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《新秀歌唱大赛温哥华选拔赛》停办时间是什么时候"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "173"
+            }
+        ]
+    },
+    {
+        "id": 457,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "泛斯拉夫颜色的三色组成是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "239"
+            }
+        ]
+    },
+    {
+        "id": 452,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "埃及神仙鱼的学名及分布地区是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "265"
+            }
+        ]
+    },
+    {
+        "id": 453,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "大雅区的旧称有哪些？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "275"
+            }
+        ]
+    },
+    {
+        "id": 462,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "博鲁特·帕霍尔何时担任斯洛文尼亚总理？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "112"
+            }
+        ]
+    },
+    {
+        "id": 460,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "孔令贻在袁世凯复辟后获得什么称号？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "192"
+            }
+        ]
+    },
+    {
+        "id": 459,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "星巴克现在是否允许店员直接成为咖啡大师"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "320"
+            }
+        ]
+    },
+    {
+        "id": 465,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "黑格尔的《精神现象学》出版于哪一年"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "95"
+            }
+        ]
+    },
+    {
+        "id": 467,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "鼓楼站1号线站厅的艺术墙展示了哪些朝代？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "133"
+            }
+        ]
+    },
+    {
+        "id": 466,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "直升机悬停分为哪两类？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "206"
+            }
+        ]
+    },
+    {
+        "id": 458,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "艾法芭为何对葛琳达将涅莎萝丝的银鞋交给桃乐丝感到愤怒"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "628"
+            }
+        ]
+    },
+    {
+        "id": 455,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美少女游戏是否等同于成人游戏？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "691"
+            }
+        ]
+    },
+    {
+        "id": 463,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "劳仑兹力方程式的积分形式如何表达"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "653"
+            }
+        ]
+    },
+    {
+        "id": 464,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "钽的α态和β态在晶体结构、硬度及电阻率方面有何差异？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "711"
+            }
+        ]
+    },
+    {
+        "id": 469,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "韩国和朝鲜在2010年6月15日向联合国安理会报告天安舰事件时各自提出了什么主张"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "660"
+            }
+        ]
+    },
+    {
+        "id": 475,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "微软MSN Search由谁启动？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "106"
+            }
+        ]
+    },
+    {
+        "id": 470,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "金印草的抗菌原理是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "648"
+            }
+        ]
+    },
+    {
+        "id": 451,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "意见领袖如何通过中介处理信息影响公众决策？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1094"
+            }
+        ]
+    },
+    {
+        "id": 461,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "天津港第三期扩建如何控制港内回淤"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1082"
+            }
+        ]
+    },
+    {
+        "id": 473,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "德涅斯特河沿岸地区对苏联航天事业有何具体贡献？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "513"
+            }
+        ]
+    },
+    {
+        "id": 476,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高崎站是哪两条新干线的分岔点"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "176"
+            }
+        ]
+    },
+    {
+        "id": 472,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国三K党如何资助墨西哥卡列斯打击教会"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "693"
+            }
+        ]
+    },
+    {
+        "id": 468,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些哲学家被视为存在主义的先驱"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1046"
+            }
+        ]
+    },
+    {
+        "id": 482,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "东山奈央的毕业院校是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "168"
+            }
+        ]
+    },
+    {
+        "id": 483,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "渠成何时转会至武汉三镇"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "153"
+            }
+        ]
+    },
+    {
+        "id": 481,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哈里森任内养老金支出达到多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "288"
+            }
+        ]
+    },
+    {
+        "id": 485,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纤钻光鱼的分布海域包括哪些"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "220"
+            }
+        ]
+    },
+    {
+        "id": 474,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "亚洲果业2009年上市股价波动原因？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "718"
+            }
+        ]
+    },
+    {
+        "id": 486,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "加里宁格勒州的人口密度是多少？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "219"
+            }
+        ]
+    },
+    {
+        "id": 477,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "史末资在和平会议中因与米尔纳的摩擦导致和谈失败吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "633"
+            }
+        ]
+    },
+    {
+        "id": 480,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "国际航空运输协会机场代码的管理机构及更新频率是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "628"
+            }
+        ]
+    },
+    {
+        "id": 489,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "朱均𨱂的生父是否被追封为楚王？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "231"
+            }
+        ]
+    },
+    {
+        "id": 479,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台湾正名运动的组织性活动何时启动"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "865"
+            }
+        ]
+    },
+    {
+        "id": 471,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中国民族主义如何从防卫意识转向扩张形式"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1554"
+            }
+        ]
+    },
+    {
+        "id": 490,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "狂野飙车5 HD高清版支持哪些平台？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "351"
+            }
+        ]
+    },
+    {
+        "id": 484,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中石器时代细石器制作有何特点？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "701"
+            }
+        ]
+    },
+    {
+        "id": 488,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "菲里皮等人（2016）的论文中建立了什么新的演化支？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "532"
+            }
+        ]
+    },
+    {
+        "id": 492,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "魔方名称何时由Magic Cube改为Rubik's Cube"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "317"
+            }
+        ]
+    },
+    {
+        "id": 487,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "ENTP类型的主导、辅助、第三及劣势功能分别是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "669"
+            }
+        ]
+    },
+    {
+        "id": 493,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "肥城市规划中的聊泰铁路何时建成"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "330"
+            }
+        ]
+    },
+    {
+        "id": 497,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "崇德飞鹰篮球队何时首次赢得甲一组联赛常规赛冠军"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "179"
+            }
+        ]
+    },
+    {
+        "id": 495,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "莫扎特的《妈妈请听我说》变奏曲包含多少段变奏"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "239"
+            }
+        ]
+    },
+    {
+        "id": 491,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "销毁循环链表的函数DestroyList如何实现？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "656"
+            }
+        ]
+    },
+    {
+        "id": 499,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "林超贤与陈嘉上合作的电影《野兽刑警》获得了哪些奖项"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "240"
+            }
+        ]
+    },
+    {
+        "id": 478,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些反舰巡航导弹可以配置红外线或雷达导引系统？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1324"
+            }
+        ]
+    },
+    {
+        "id": 496,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "直哉在《读卖新闻》发表的作品创作动机是什么"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "464"
+            }
+        ]
+    },
+    {
+        "id": 494,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "芳香疗法的嗅觉吸收法包括哪些具体方式"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "826"
+            }
+        ]
+    },
+    {
+        "id": 498,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "游戏中的专属伙伴通常与哪些剧情相关"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "883"
+            }
+        ]
+    }
+]

@@ -1,0 +1,12 @@
+CUDA_VISIBLE_DEVICES=0 python -m vllm.entrypoints.openai.api_server \
+    --model /home/test/workspace/model/Qwen3-14B \
+    --enable-lora \
+    --max-lora-rank 16 \
+    --lora-modules qwen-length-predictor=/home/test/workspace/ft_qwen3_4_predict/stored_model/instruct-14b-9-cn-50/checkpoint-120 \
+    --tensor-parallel-size 1 \
+    --dtype bfloat16 \
+    --port 12345 \
+    --gpu-memory-utilization 0.8 \
+    --max-model-len 8192 \
+    --override-generation-config '{"temperature": 0, "top_p": 1.0, "top_k": 1}' \
+    --trust-remote-code 

@@ -1,0 +1,1302 @@
+[
+    {
+        "id": 0,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "上海市革命委员会的成立和撤销时间分别是什么时候？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "72"
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "黄信介和张俊宏何时被假释出狱？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "81"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "融贯主义如何界定知识的证实条件"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1024"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《模拟市民3》的前四个组合分别是什么主题"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "341"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "墨西哥游击队如何报复美军"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "92"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "明光社卖旗活动广告费用与声称的财赤金额有何矛盾"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "102"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁在1970年代建议创办香港国际电影节？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "281"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "伯尔尼州哪些地区德语和法语同为官方语言"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "481"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "中亚、西亚及周边地区的主要历史帝国与汗国有哪些？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "907"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "上海黄包车何时从日本引入并称为什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "389"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "此人去世的具体时间和享年是多少？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "137"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "东旭苑是香港岛首个采用康和式设计的居屋屋苑吗？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "152"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "花园大楼得名的原因是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "184"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "波特酒的酒精度数为何较高？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "618"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "骆驼的尿液为何呈浓汁状？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "557"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "马特兰人必须佩戴什么面罩以保持身体机能和健康"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "247"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "古代中文断句的三条方法是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "728"
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "M16A3的上机匣类型与M16A4有何不同"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1004"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《魔戒》中文译本共有多少种版本？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "521"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "奉安大典的奉安日具体是哪一天？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "18"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "第22届台湾同志游行的主题及特色是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "125"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "合山市煤炭累计储量是多少"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "226"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "罗斯玛·曼梳面临哪些贪污指控"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "417"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Java的迭代器支持哪些方法"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "752"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "迈克耳孙－莫雷实验的目的是验证以太是否存在"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "440"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "艾伦·劳瑞的《澳洲食肉植物》共有多少册？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "185"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏秦游说六国的巧辩言论记载于哪些文献"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "401"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "二纵第4师第10团在1947年12月16日法库战斗中歼灭多少敌人？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "156"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《谁是新中国》被中华人民共和国政府列为禁书的具体原因是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "88"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "九赞头里的灵感堂供奉的是哪位神明？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "401"
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "美国何时向科威特移交了两名关塔那摩囚犯？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "190"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "奖励课程一周内可以进行几次？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "274"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "几何光学的别称及其核心概念是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "525"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "卡苏里在1822年晋见乔治四世时提到自己被指控什么罪名？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "89"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "威斯布鲁克职业生涯最高分45分是在哪场比赛中取得的"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "362"
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "变色龙如何通过摇晃树枝和树叶进行交流？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "573"
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纱帽街道是何时设立的"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "241"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《红豆面包》中，安南俊和韩家岚如何从冤家发展为恋人"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "783"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "用户收到的电子邮件中，垃圾邮件平均占比是多少"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "453"
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏家埠战役中红军歼灭和俘虏的国军人数各是多少"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "72"
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "1949年4月13日，伞兵第三团及哪些部队乘坦克登陆舰离开上海？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "53"
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "冷战时期美苏弹道导弹潜艇如何形成第二次核反击力量？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "858"
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "45MBK80000型邮政行李车的内部结构如何？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "905"
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "穿越巴斯海峡最快捷最廉价的方式是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "605"
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "红十字国际委员会在二战期间为何未继续争取纳粹将集中营囚犯与战俘平等对待"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "886"
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪次地铁爆炸案被车臣武装组织声称负责"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "89"
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "水的液态和气态相界在什么条件下中断？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "551"
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "韦根足球俱乐部在1953-54年期间获得了哪些地区性比赛的冠军？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "382"
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台南公园管理所何时被公告为市定古迹"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "90"
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "毕师铎原本以为高骈派谁来劳军以传达吕用之的罪行？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "164"
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "硝酸与氢氧化钠反应的化学方程式是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "175"
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "副作用和毒性反应的主要区别是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "432"
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李明瑞何时由陈豪人、俞作豫介绍加入中国共产党"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "178"
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "2008年11月4日两岸会谈签署了哪些协议"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "224"
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "冥王星和冥卫一为何被归类为矮行星而非行星"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "580"
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁在公元992年占领萨曼王朝首都布哈拉？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "227"
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "明朝六科给事中的职责是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "652"
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "李军和陈昌芳发现19世纪南昌话与现代南昌话在韵尾和声调上是否基本一致"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "674"
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "截至2025年8月，西南航空机队是否全采用波音737"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "341"
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "爱沙尼亚人民联盟在2003年和2007年议会选举中的得票率分别是多少？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "155"
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "“三十六体”的说法最早见于哪部史书"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "248"
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些语言使用半闭前圆唇元音"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "952"
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "脏矩形技术如何减少2D游戏屏幕更新的资源浪费"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1452"
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "胡佛于1944年1月7日因急性心脏病发作去世，夏拔如何发现她"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "167"
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "钱海燕的漫画作品有哪些"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "636"
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "鸣人是如何击败鸢并回归现实的"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "627"
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "南邦府的行政区划分为多少县、区和村落？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "337"
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "Thunderbird如何处理大附件？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "715"
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "台湾在2009年高雄世运会浮士德球比赛中的排名是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "42"
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "单组元离心式喷嘴的排列方式及对应的氧化剂喷嘴数与燃料喷嘴数比例"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1564"
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "汪师韩因何事被免官"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "293"
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些组织反对8号提案并给出反对理由？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "626"
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "港铁路线的命名方式是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "356"
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "慈云阁B座和E座共有多少骨灰龛位？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "203"
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "陈岚因何原因在2010年代进入公众视野？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "123"
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "方大同声线变化的原因是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "553"
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "泰安道在1946年更名前的名称是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "90"
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "小牧、长久手之战后，羽柴秀吉如何笼络德川家康"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "774"
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "尼尔森·雷蒙·克鲁斯·马丁内斯在哪一年帮助金莺队赢得ALEC并进入ALCS"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "140"
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "北京地铁所有线路何时完成安全门加装"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "423"
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "符拉迪沃斯托克最大的大学及其学生人数和员工数量是多少？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "291"
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "绿簇舌巨嘴鸟的分布范围包括哪些国家和地区？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "230"
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "谁击败了被破灭之光操控的斋王"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "114"
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "诃额仑在成吉思汗登基后获得的赏赐及其感受如何？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "634"
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "恒压电源适用于哪些自动焊接工艺？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "662"
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "柏林爱乐乐团拒绝聘任萨宾娜·迈耶的具体原因是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "317"
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "亦捷科际关西总站的原名是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "293"
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "礼贤会在华传教的范围集中在哪些地区"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "291"
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "圣道明文化中心为何被视为拉丁美洲最佳修复工程？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "495"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "红毛城出土的铁球推测为何物"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "韩毓海的《五百年来的中国与世界》主要分析什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "671"
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《大毘婆沙论》中尊者制造《发智论》的三个原因是什么？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "555"
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "《溏心风暴》的AGB收视数据来源是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "777"
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "列斯联共获得过几次英格兰顶级联赛冠军？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "122"
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "斯大林为何修改华西列夫斯基等人制定的反侵略作战计划"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "105"
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "池间岛何时通过石桥连接成一岛？"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "144"
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高一升高二时，数理实验班的转入条件是什么"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1049"
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "黄琪翔1949年8月北上后参加了什么会议并担任哪些职务"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "85"
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "OFDM技术如何通过正交子载波对抗频率选择性衰减并提高频谱利用率"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1510"
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高斯引理在二次互反律证明中起什么作用"
+            },
+            {
+                "from": "deepseek-v3.2",
+                "value": "1011"
+            }
+        ]
+    }
+]

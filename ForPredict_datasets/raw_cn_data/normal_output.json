@@ -1,0 +1,1302 @@
+[
+    {
+        "id": 0,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "歌手演唱时戴的耳返里有什么声音？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "599"
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "真的存在 易瘦体质\" 吗？\"，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "688"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "全国各省的名字为什么这么取？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1198"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "深色和浅色蔬菜营养有区别吗？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "850"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "飞机起飞时为什么要收起起落架？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "473"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么冬天的太阳看起来比较小？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "470"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "米饭和面条哪个升糖指数更高？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "426"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羽绒服和棉服的保暖原理有什么不同？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "772"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么海水是咸的而河水是淡的？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "550"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "睡前喝牛奶真的能帮助睡眠吗？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "653"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "十二生肖为什么没有猫？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "636"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高铁和动车的本质区别是什么？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "1060"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么蚊子总喜欢叮咬特定的人？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "624"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "豆腐和豆浆的营养成分哪个更易吸收？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "734"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么沙漠里的沙子不能用来盖房子？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "566"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "南北半球的季节为什么是相反的？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "642"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "牛仔裤为什么最初是为工人设计的？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "443"
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么煮熟的鸡蛋蛋黄会有一层灰绿色？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "510"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "电梯在运行时突然断电会自由落体吗？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "474"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么熬夜后会出现黑眼圈和眼袋？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "837"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "蜂蜜放久了会结晶是变质了吗？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "421"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么高山上的开水达不到 100 摄氏度？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "425"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "旗袍的设计灵感来源于哪种传统服饰？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "411"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么鲸鱼会频繁地跃出水面？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "618"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "馒头和面包的发酵原理有什么不同？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "986"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么打雷的时候先看到闪电再听到雷声？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "481"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "丝绸和蚕丝被的原料是同一种物质吗？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "569"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么冰箱里的食物会串味？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "652"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "地球的自转方向是自西向东还是自东向西？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "107"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么煮熟的螃蟹会变成红色？，"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "350"
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "哪些绿植适合放在电脑旁防辐射？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "744"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "写一段亮眼的小红书宣传文案"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "181"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "地铁车厢里的大风是哪来的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "499"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "苏打饼上为什么要扎那么多洞？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "379"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么冰箱冷藏室不建议放香蕉？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "499"
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羽绒服清洗后结块了该怎么处理？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "934"
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "飞机上的黑匣子是什么颜色的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "202"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么冬天的玻璃窗会结一层冰花？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "542"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "螺蛳粉的臭味主要来源于哪种配料？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "157"
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "运动鞋的气垫到底有什么作用？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "818"
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么火车轨道下面要铺碎石子？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "557"
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "隔夜的白开水到底能不能喝？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "596"
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纯棉衣服和化纤衣服哪个更容易起球？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "476"
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么下雨天蜻蜓会飞得很低？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "389"
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "方便面的面饼为什么是波浪形的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "373"
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "汽车的安全带为什么会自动回缩？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "672"
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么橘子皮可以去除冰箱异味？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "363"
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高跟鞋的鞋跟高度和舒适度有什么关系？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "731"
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "轮船的锚在深海里也能固定住吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "598"
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么切开的苹果放久了会变黄？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "705"
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羊毛衫为什么不能用热水清洗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "568"
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么沙漠里会出现海市蜃楼？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "593"
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "速冻饺子和新鲜饺子的营养差别大吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "723"
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "自行车的轮胎为什么要充气而不是实心的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "618"
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么夏天的夜晚星星看起来更多？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "618"
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纯棉毛巾和竹纤维毛巾哪个吸水性更好？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "676"
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高铁的车窗玻璃为什么是茶色的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "374"
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么发芽的土豆不能吃？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "477"
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "冲锋衣的防水透气功能是怎么实现的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "750"
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么月亮会有阴晴圆缺的变化？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "348"
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么米饭放凉后会变硬？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "474"
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "纯棉和莫代尔面料哪个更适合做睡衣？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "855"
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "飞机起飞前为什么要关闭电子设备？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "563"
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么极光只出现在高纬度地区？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "602"
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "螺蛳粉里的腐竹是怎么制作的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "574"
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "冲锋衣和软壳衣的防风防水性能有什么区别？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "883"
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "高铁为什么没有安全带？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "509"
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么水星和金星没有卫星？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "577"
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "隔夜茶到底能不能喝？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "839"
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "牛仔裤为什么会越洗越宽松？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "683"
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "轮船为什么能浮在水面上？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "708"
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么彩虹是弧形的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "701"
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么发芽的大蒜还能吃？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "660"
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羊毛衫起球后怎么处理最有效？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "753"
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "地铁为什么会有屏蔽门？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "547"
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么冬夜的星星看起来更亮？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "548"
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么酸奶比牛奶更容易消化？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "485"
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "真丝衣服为什么不能用洗衣机洗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "637"
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "汽车的后视镜为什么是凸面镜？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "563"
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么太阳系里的行星轨道都是椭圆的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "660"
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么煮饺子的时候要加冷水？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "438"
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "羽绒服的蓬松度越高保暖性越好吗？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "660"
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "飞机上的氧气面罩是从哪里来的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "505"
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么彗星会有尾巴？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "344"
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么蜂蜜能保存很久都不会变质？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "540"
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "帆布鞋和板鞋的鞋底材质有什么不同？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "686"
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "火车为什么要在铁轨上行驶？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "489"
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么月食只会发生在满月的时候？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么西兰花焯水后颜色更鲜艳？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "478"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "防晒衣的防晒原理是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "542"
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么电梯里的镜子不是普通的镜子？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "502"
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么火星看起来是红色的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "406"
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么煮鸡蛋时加盐不容易破壳？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "522"
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "皮衣应该怎么保养才能保持光泽？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "619"
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "公交车的后门为什么是内摆式的？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "523"
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么流星雨会定期出现？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "598"
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么柿子放软了才更好吃？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "621"
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "运动内衣和普通内衣的区别是什么？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "795"
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么桥梁会有伸缩缝？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "516"
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "conversations": [
+            {
+                "from": "human",
+                "value": "为什么地球的两极会有极昼和极夜现象？"
+            },
+            {
+                "from": "Qwen3-14B",
+                "value": "622"
+            }
+        ]
+    }
+]
